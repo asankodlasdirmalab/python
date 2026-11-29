@@ -9,7 +9,7 @@
 7. `ededler = [5, 10, 15, 20, 25]` listindən 1-ci indeksdəki elementi silin (pop)),
 8. Həmin listi  `.clear()` ilə listi tam silin
 9. `ededler = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` listində slicing ilə çıxarın: ilk 3 element, son 3 element
-10. `x = [1, 2, 3]` və `y = [4, 5]` listlərini `+` ilə birləşdirib `z` dəyişəninə yazın. Sonra `[0] * 5` və `[1, 2] * 3` ifadələrinin nəticəsini yoxlayın.
+10. `x = [1, 2, 3]` və `y = [4, 5]` listlərini `+` ilə birləşdirin
 11. `a = [1, 2, 3]` yazın. `b = a` edin, sonra `b.append(4)` yazın və hər iki listi göstərin. Nə görürsünüz? Sonra `c = a.copy()` edib `c.append(5)` yazın və `a`, `c` listlərini göstərin. Fərqi şərh (`#`) ilə izah edin.
 12. `ededler = [5, 2, 8, 1, 9, 3]` verilib. Ədədləri azdan çoxa sıralayın və daha çoxdan aza sıralayın (sort)
 13. `herfler = ["a", "b", "c", "d"]` listini tərsinə çevirin (reverse)
