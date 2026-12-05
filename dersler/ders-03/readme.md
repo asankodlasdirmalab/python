@@ -2,7 +2,19 @@
 
 > ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
 
-## 1. String nədir?
+### Mövzular
+
+* [**1. String nədir?**](#1-string-nədir)
+* [**2. Birləşdirmə (concatenation) `+`**](#2-birləşdirmə-concatenation-)
+* [**3. Formatlama**](#3-formatlama)
+* [**4. `str()` ilə çevirmə**](#4-str-ilə-çevirmə)
+* [**5. Escape simvolları**](#5-escape-simvolları)
+* [**6. Çoxsətirli yazı**](#6-çoxsətirli-yazı)
+* [**7. String metodları**](#7-string-metodları)
+* [**8. İndekslər, slicing və `len()`**](#8-i̇ndekslər-slicing-və-len)
+* [**Ümumi Xülasə**](#ümumi)
+
+### 1. String nədir?
 
 **String (`str`)** mətn tipidir. Dırnaq içində yazılır, tək (`'...'`) və ya cüt (`"..."`) dırnaq ola bilir:
 

@@ -1,4 +1,6 @@
-# Python Dərs 4: Şərtlər (Conditions)
+# Tapşırıqlar - Şərtlər
+
+> ### 📖[ MATERIAL](./readme.md)
 
 ### Tapşırıqlar
 
