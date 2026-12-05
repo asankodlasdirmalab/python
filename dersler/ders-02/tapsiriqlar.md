@@ -1,6 +1,10 @@
+<a href="https://github.com/asankodlasdirmalab" target="_blank">
+  <img align="right" src="https://github.com/asankodlasdirmalab.png" width="52" height="52" alt="GitHub Profil" style="border-radius: 50%;" />
+</a>
+
 # Tapşırıqlar - Dəyişənlər, data tipləri, input() və operatorlar
 
-[Material](./readme.md)
+> ### 📖[ MATERIAL](./readme.md)
 
 ## Tapşırıqlar
 
@@ -17,14 +21,14 @@
 11. `(10 + 5) * 2 - 8 / 4` ifadəsinin nəticəsini terminalda göstərin.
 12. Adı `tempratur` olan bir dəyişən yaradın və ona kəsr ədəd təyin edin
 
-## **Suallar**
+## Suallar
 
-* Dəyişən (variable) nədir?
-* məlumat tipləri (data types)  nədir və hansılar var?
-* Dəyişən adlandırarkən hansı qaydalara əməl etməliyik?
-* `input()` funksiyası nə üçündür?
-* `input()` funksiyası istifadəçidən məlumatı həmişə hansı tipdə götürür?
-* `"25"` dəyəri ilə `25` dəyəri arasında nə fərq var?
-* `int(45.99)` yazsaq ekranda neçə çıxar və niyə?
-* `//` nə üçündür?
-* Qüvvətə yüksəltmə üçün hansı operatordan istifadə olunur?
+- Dəyişən (variable) nədir?
+- məlumat tipləri (data types) nədir və hansılar var?
+- Dəyişən adlandırarkən hansı qaydalara əməl etməliyik?
+- `input()` funksiyası nə üçündür?
+- `input()` funksiyası istifadəçidən məlumatı həmişə hansı tipdə götürür?
+- `"25"` dəyəri ilə `25` dəyəri arasında nə fərq var?
+- `int(45.99)` yazsaq ekranda neçə çıxar və niyə?
+- `//` nə üçündür?
+- Qüvvətə yüksəltmə üçün hansı operatordan istifadə olunur?
