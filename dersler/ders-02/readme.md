@@ -1,8 +1,10 @@
+
+
+# Material - Dəyişənlər, data tipləri, input() və operatorlar
+
 <a href="https://github.com/asankodlasdirmalab" target="_blank">
   <img align="right" src="https://github.com/asankodlasdirmalab.png" width="52" height="52" alt="GitHub Profil" style="border-radius: 50%;" />
 </a>
-
-# Material - Dəyişənlər, data tipləri, input() və operatorlar
 
 > ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
 
