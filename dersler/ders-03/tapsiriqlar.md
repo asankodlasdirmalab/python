@@ -1,6 +1,6 @@
-# Python Dərs 3: String ilə işləmə
+# Tapşırıqlar - String ilə işləmə
 
-### Tapşırıqlar
+> ### 📖[ MATERIAL](./readme.md)
 
 1. `"Salam"` və `"Python"` sətirlərini `+` ilə birləşdirib terminalda göstərin (aralarında boşluq olsun).
 2. Adı `şeher` olan dəyişənə `"Bakı"` dəyərini verin və  `"Mən Bakıda yaşayıram"` cümləsini qurub göstərin
