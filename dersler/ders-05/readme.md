@@ -1,4 +1,3 @@
-
 # **Material - Listlər**
 
 ## **1. List nədir?**

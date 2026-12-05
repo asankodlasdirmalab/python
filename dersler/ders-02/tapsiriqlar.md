@@ -1,4 +1,6 @@
-# Python Dərs 2: Variables və Riyazi Operatorlar
+# Tapşırıqlar - Dəyişənlər, data tipləri, input() və operatorlar
+
+[Material](./readme.md)
 
 ## Tapşırıqlar
 
