@@ -1,3 +1,7 @@
+# Tapşırıqlar - Listlər
+
+> ### 📖[ MATERIAL](./readme.md)
+
 ### Tapşırıqlar
 
 1. `meyveler` adlı list yaradın: `"alma"`, `"armud"`, `"nar"`, `"üzüm"`

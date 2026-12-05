@@ -1,28 +1,49 @@
-# **Material - Listlər**
+# Material - Listlər
 
-## **1. List nədir?**
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
 
-**İndiyə qədər hər məlumat üçün ayrıca dəyişən yaradırdıq:**
+## Mövzular
 
-```py
+* [1. List nədir?](#1-list-n%C9%99dir)
+* [2. List yaratmaq](#2-list-yaratmaq)
+* [3. Elementlər və indekslər](#3-elementl%C9%99r-v%C9%99-indeksl%C9%99r)
+* [4. Əlavə etmək](#4-%C9%99lav%C9%99-etm%C9%99k)
+* [5. Silmək](#5-silm%C9%99k)
+* [6. Slicing və birləşdirmə](#6-slicing-v%C9%99-birl%C9%99%C5%9Fdirm%C9%99)
+* [7. Kopyalama və referans problemi](#7-kopyalama-v%C9%99-referans-problemi)
+* [8. Sıralama, tərsinə çevirmə, axtarış](#8-s%C4%B1ralama-t%C9%99rsin%C9%99-%C3%A7evirm%C9%99-axtar%C4%B1%C5%9F)
+* [9. in və not in](#9-in-v%C9%99-not-in)
+* [10. split(): sözləri listə çevirmək](#10-split-s%C3%B6zl%C9%99ri-list%C9%99-%C3%A7evirm%C9%99k)
+* [11. len(), min(), max(), sum()](#11-len-min-max-sum)
+* [Ümumi](#14-x%C3%BClas%C9%99)
+
+---
+
+## 1. List nədir?
+
+Normalda hər məlumat üçün ayrıca dəyişən yaradırdıq:
+
+```python
 seher1 = "Bakı"
 seher2 = "Gəncə"
 seher3 = "Sumqayıt"
 ```
 
-**100 şəhər olsa, 100 dəyişən yazmaq lazım gələrdi. List bir neçə dəyəri bir dəyişəndə, ardıcıllıqla saxlayır.**
+100 şəhər olsa, 100 dəyişən yazmaq lazım gələrdi. Ancaq **List** istifadə edərək məlumatları qruplaşdırmaq olur artıq hər bir məlumat yeni dəyişən yaratmağa ehtiyac yoxdur
 
-```py
+```python
 seherler = ["Bakı", "Gəncə", "Sumqayıt"]
 ```
 
-## **2. List yaratmaq**
+## 2. List yaratmaq
 
-**Kvadrat mötərizə `[]` içində, elementlər vergüllə ayrılır:**
+Kvadrat mötərizə `[]` içində, elementlər vergüllə ayrılır:
 
-```py
+```python
 seherler = ["Bakı", "Gəncə", "Sumqayıt", "Şəki", "Lənkəran"]
+
 ededler = [10, 20, 30]
+
 bos = []
 
 print(seherler)         # ['Bakı', 'Gəncə', 'Sumqayıt', 'Şəki', 'Lənkəran']
@@ -30,25 +51,29 @@ print(type(seherler))   # <class 'list'>
 print(len(seherler))    # 5
 ```
 
-**Eyni listdə müxtəlif tipli elementlər ola bilər:**
+Eyni listdə **müxtəlif tipli** elementlər ola bilər:
 
-```py
+```python
 melumat = ["Elnur", 20, True, 1.75]
 ```
 
-**Amma praktikada adətən eyni tipli elementlər saxlanılır (şəhərlər, ballar, adlar).**
+Amma praktikada adətən eyni tipli elementlər saxlanılır
 
-**`list()` funksiyası da list yaradır:**
+`list()` funksiyası da list yaradır:
 
-```py
+```python
 print(list("salam"))    # ['s', 'a', 'l', 'a', 'm']
 ```
 
-## **3. İndekslər**
+## 3. Elementlər və indekslər
 
-**Hər elementin yeri (indeksi) var və indekslər 0-dan başlayır.**
+Hər elementin yeri (indeksi) var və  **indekslər 0-dan başlayır**
 
-```py
+| Element | `"Bakı"` | `"Gəncə"` | `"Sumqayıt"` | `"Şəki"` | `"Lənkəran"` |
+| ------- | ----------- | ------------- | --------------- | ------------ | ---------------- |
+| İndeks | 0           | 1             | 2               | 3            | 4                |
+
+```python
 seherler = ["Bakı", "Gəncə", "Sumqayıt", "Şəki", "Lənkəran"]
 
 print(seherler[0])     # Bakı
@@ -57,40 +82,37 @@ print(seherler[-1])    # Lənkəran (sonuncu)
 print(seherler[-2])    # Şəki (sondan ikinci)
 ```
 
-**Mənfi indeks sondan sayır. Listin son elementini tapmaq üçün uzunluğu bilmək lazım deyil: `seherler[-1]` həmişə sonuncudur.**
+### Mövcud olmayan indeks error qaytarır
 
-### **⚠️ Mövcud olmayan indeks**
-
-```py
+```python
 print(seherler[5])
 # IndexError: list index out of range
 ```
 
-**5 element varsa, ən böyük indeks `4`-dür.**
+5 element varsa, ən böyük indeks `4`-dür.
 
-### **Elementi dəyişmək**
+### Elementi dəyişmək
 
-**List mutable-dır (dəyişdirilə bilər):**
+List  **mutable**-dır yəni dəyişdirilə bilər
 
-```py
+```python
 seherler[0] = "Naxçıvan"
-print(seherler)   
-# ['Naxçıvan', 'Gəncə', 'Sumqayıt', 'Şəki', 'Lənkəran']
+print(seherler)   # ['Naxçıvan', 'Gəncə', 'Sumqayıt', 'Şəki', 'Lənkəran']
 ```
 
-## **4. Əlavə etmək**
+## 4. Əlavə etmək
 
-### **`.append()`: sona əlavə edir**
+### `.append()`: sona əlavə edir
 
-```py
+```python
 ededler = [10, 20, 30]
 ededler.append(40)
 print(ededler)   # [10, 20, 30, 40]
 ```
 
-### **`.insert(indeks, element)`: istənilən yerə əlavə edir**
+### `.insert(indeks, element)`: istənilən yerə əlavə edir
 
-```py
+```python
 ededler.insert(0, 5)     # 0-cı indeksə
 print(ededler)           # [5, 10, 20, 30, 40]
 
@@ -98,59 +120,46 @@ ededler.insert(2, 15)    # 2-ci indeksə, qalanlar sağa sürüşür
 print(ededler)           # [5, 10, 15, 20, 30, 40]
 ```
 
-### **`.extend()`: başqa listin elementlərini əlavə edir**
+### `.extend()`: başqa listin elementlərini əlavə edir
 
-```py
+```python
 a = [1, 2, 3]
 b = [4, 5]
 a.extend(b)
 print(a)   # [1, 2, 3, 4, 5]
 ```
 
-### **`.append()` ilə `.extend()` fərqi (çox vacib!)**
+| Metod             | Nə edir?                     |
+| ----------------- | ----------------------------- |
+| `.append(x)`    | sona əlavə edir             |
+| `.insert(i, x`  | indeksin yerinə əlavə edir |
+| `.extend(list)` | listlə birləşdirir         |
 
-```py
-a = [1, 2, 3]
-a.append([4, 5])
-print(a)        # [1, 2, 3, [4, 5]]   → list içində list
-print(len(a))   # 4
+## 5. Silmək
 
-a = [1, 2, 3]
-a.extend([4, 5])
-print(a)        # [1, 2, 3, 4, 5]
-print(len(a))   # 5
-```
+### `.remove(element)`: dəyərə görə silir
 
-## **5. Silmək**
-
-### **`.remove(element)`: dəyərə görə silir**
-
-```py
+```python
 renkler = ["qırmızı", "mavi", "yaşıl", "mavi"]
 renkler.remove("mavi")
 print(renkler)   # ['qırmızı', 'yaşıl', 'mavi']
 ```
 
-* **Yalnız ilk tapılanı silir.**
-* **Element listdə yoxdursa `ValueError` verir. Əvvəlcə `in` ilə yoxlamaq olar.**
+* Yalnız **ilk** tapılanı silir.
+* Element listdə yoxdursa `ValueError` verir. Errorun qarşısın almaq üçün  `in` ilə yoxlamaq olar.
 
-### **`.pop()`: indeksə görə silir və silinəni qaytarır**
+### `.pop()`: indeksə görə silir
 
-```py
+```python
 ededler = [10, 20, 30, 40]
 
-son = ededler.pop()      # parametrsiz: sonuncunu silir
-print(son)               # 40
-print(ededler)           # [10, 20, 30]
-
-ilk = ededler.pop(0)     # 0-cı indeksdəkini silir
-print(ilk)               # 10
-print(ededler)           # [20, 30]
+ededler.pop(0)     # 0-cı indeksdəkini silir
+print(ededler)      # [20, 30]
 ```
 
-### **`del`: indeksə görə silir (heç nə qaytarmır)**
+### `del`: indeksə görə silir
 
-```py
+```python
 ededler = [10, 20, 30, 40, 50]
 del ededler[0]
 print(ededler)    # [20, 30, 40, 50]
@@ -159,64 +168,67 @@ del ededler[1:3]  # slicing ilə bir neçəsini silmək olar
 print(ededler)    # [20, 50]
 ```
 
-### **`.clear()`: hamısını silir**
+### `.clear()`: hamısını silir
 
-```py
+```python
 ededler.clear()
 print(ededler)   # []  (list qalır, amma boşdur)
 ```
 
-**`del ededler` yazsaq dəyişənin özü silinir, sonra `print(ededler)` `NameError` verir.**
+`del ededler` yazsaq dəyişənin özü silinir, sonra `print(ededler)` `NameError` verir.
 
-## **6. Slicing və birləşdirmə**
+## 6. Slicing və birləşdirmə
 
-### **Slicing: `[start:stop:step]`**
+### Slicing: Listin bir hissəsini götürmək
 
-**Dərs 3-dəki string slicing ilə eynidir. `stop` daxil deyil.**
-
-```py
+```python
 ededler = [10, 20, 30, 40, 50, 60]
 
 print(ededler[:3])      # [10, 20, 30]      ilk 3
+
 print(ededler[3:])      # [40, 50, 60]      3-cü indeksdən sona
+
 print(ededler[1:4])     # [20, 30, 40]
+
 print(ededler[-2:])     # [50, 60]          son 2
+
 print(ededler[::2])     # [10, 30, 50]      hər ikinci
+
 print(ededler[::-1])    # [60, 50, 40, 30, 20, 10]   tərsinə
+
 print(ededler[10:])     # []                xəta vermir, boş list
 ```
 
-**Slicing yeni list qaytarır, orijinal dəyişmir.**
+Slicing **yeni list** qaytarır, orijinal dəyişmir.
 
-### **`+` ilə birləşdirmək**
+### `+` ilə birləşdirmək
 
-```py
+```python
 a = [1, 2, 3]
 b = [4, 5]
 c = a + b
-print(c)        # [1, 2, 3, 4, 5]   yeni list
-print(a)        # [1, 2, 3]         dəyişmədi
+print(c)        # [1, 2, 3, 4, 5]  
 ```
 
-**Yalnız list + list işləyir:**
+Yalnız **list + list** işləyir:
 
-```py
+```python
 print([1, 2] + [3])    # [1, 2, 3]
 print([1, 2] + 3)      # TypeError
 ```
 
-### **`*` ilə təkrarlamaq**
+### `*` ilə təkrarlamaq
 
-```py
+```python
 print([0] * 5)         # [0, 0, 0, 0, 0]
 print([1, 2] * 3)      # [1, 2, 1, 2, 1, 2]
 ```
 
-## **7. Kopyalama və referans problemi**
+## 7. Kopyalama və referans problemi
 
-**Bu mövzu ən çox səhv edilən yerdir.**
+Bu mövzu bir dəyişəni digər dəyişənə kopyalamaq yerinə eyni pointer istifadə etməsinə görə yaranan problemlə əlaqədardır
 
-```py
+```python
 a = [1, 2, 3]
 b = a
 b.append(4)
@@ -225,11 +237,11 @@ print(a)   # [1, 2, 3, 4]   ← a da dəyişdi!
 print(b)   # [1, 2, 3, 4]
 ```
 
-**`b = a` kopya yaratmır. Eyni listə ikinci ad verir. Bu, eyni evin iki açarı kimidir: biri içəri girib mebeli dəyişsə, o birisi də dəyişikliyi görür.**
+`b = a`  **kopya yaratmır** . Sadəcə a listini başqa eyni şəkildə başqa adla yaradır. Bu, eyni evin iki açarı olması kimidir. Hər ikisidə eyni dəyər kimi  sayılır. b-yə nə dəyişiklik edilsə onu a-ya da tətbiq edəcək
 
-### **Əsl kopya: `.copy()`**
+### Əsl kopya: `.copy()`
 
-```py
+```python
 a = [1, 2, 3]
 c = a.copy()
 c.append(5)
@@ -238,11 +250,11 @@ print(a)   # [1, 2, 3]      ← dəyişmədi
 print(c)   # [1, 2, 3, 5]
 ```
 
-### **`is` ilə yoxlamaq**
+### `is` ilə yoxlamaq
 
-**`is` iki dəyişənin eyni obyekt olub-olmadığını yoxlayır, `==` isə məzmunun eyni olub-olmadığını:**
+`is` iki dəyişənin **eyni obyekt** olub-olmadığını yoxlayır
 
-```py
+```python
 a = [1, 2, 3]
 b = a
 c = a.copy()
@@ -252,22 +264,20 @@ print(a is c)    # False   (ayrı listlər)
 print(a == c)    # True    (məzmun eynidir)
 ```
 
-### **Kopyalamağın digər yolları**
+### Kopyalamağın digər yolları
 
-```py
-d = a[:]         # tam slicing
+```python
+d = a[:]         # slicing
 e = list(a)      # list() funksiyası
 ```
 
-**Hamısı yeni list yaradır.**
+Hamısı yeni list yaradır.
 
-**Qeyd (güclü tələbələr üçün): `.copy()` list içində list olduqda yalnız xarici qatı kopyalayır (shallow copy). İç listlər hələ də ortaqdır.**
+## 8. Sıralama, tərsinə çevirmə, axtarış
 
-## **8. Sıralama, tərsinə çevirmə, axtarış**
+### `.sort()` və `sorted()`
 
-### **`.sort()` və `sorted()`**
-
-```py
+```python
 a = [5, 2, 8, 1]
 
 print(sorted(a))   # [1, 2, 5, 8]   yeni list qaytarır
@@ -280,26 +290,22 @@ a.sort(reverse=True)
 print(a)           # [8, 5, 2, 1]   böyükdən kiçiyə
 ```
 
-```py
-a = [3, 1, 2]
-print(a.sort())    # None
-```
+|                       | `.sort()` | `sorted(a)`      |
+| --------------------- | ----------- | ------------------ |
+| Orijinalı dəyişir? | ✅          | ❌                 |
+| Nə qaytarır?        | `None`    | yeni sıralı list |
 
-**`.sort()` listi dəyişir, amma nəticə qaytarmır.**
+String-lər üçün sıralama mövcuddur:
 
-**String-lər üçün sıralama simvol kodlarına görə gedir:**
-
-```py
+```python
 seherler = ["Şəki", "Bakı", "Lənkəran", "Gəncə", "Sumqayıt"]
 seherler.sort()
 print(seherler)   # ['Bakı', 'Gəncə', 'Lənkəran', 'Sumqayıt', 'Şəki']
 ```
 
-**Qeyd: böyük hərflər kiçiklərdən əvvəl gəlir, `Ə`, `Ç` kimi Azərbaycan hərfləri isə əlifba sırasında yox, Unicode kodu ilə düzülür.**
+### `.reverse()` və `[::-1]`
 
-### **`.reverse()` və `[::-1]`**
-
-```py
+```python
 a = [1, 2, 3]
 a.reverse()
 print(a)          # [3, 2, 1]   orijinalı dəyişdi
@@ -309,13 +315,14 @@ print(b[::-1])    # [3, 2, 1]   yeni list
 print(b)          # [1, 2, 3]   orijinal dəyişmədi
 ```
 
-### **`.index()` və `.count()`**
+### `.index()` və `.count()`
 
-```py
+```python
 ededler = [4, 7, 2, 7, 9]
 
 print(ededler.index(7))    # 1   (ilk tapılanın indeksi)
 print(ededler.index(9))    # 4
+
 print(ededler.count(7))    # 2   (neçə dəfə var)
 print(ededler.count(100))  # 0
 
@@ -323,76 +330,62 @@ print(ededler.index(100))
 # ValueError: 100 is not in list
 ```
 
-**Fərq: string-in `.find()` metodu tapmasa `-1` qaytarırdı, list-in `.index()` metodu isə xəta verir.**
+## 9. in və not in
 
-## **9. `in` və `not in`**
+Elementin listdə olub-olmadığını yoxlayır və `True/False` qaytarır:
 
-**Elementin listdə olub-olmadığını yoxlayır və `True/False` qaytarır:**
-
-```py
+```python
 seherler = ["Bakı", "Gəncə", "Sumqayıt", "Şəki"]
 
 print("Bakı" in seherler)         # True
+
 print("Quba" in seherler)         # False
+
 print("Quba" not in seherler)     # True
 ```
 
-**Dərs 4-dəki şərtlərlə birləşdirək:**
+Silməzdən əvvəl yoxlamaq xətadan qoruyur:
 
-```py
-sehir = input("Şəhər: ").strip().title()
-
-if sehir in seherler:
-    print(f"{sehir} siyahıda var")
-else:
-    print(f"{sehir} siyahıda yoxdur")
-```
-
-**Silməzdən əvvəl yoxlamaq xətadan qoruyur:**
-
-```py
+```python
 if "Quba" in seherler:
     seherler.remove("Quba")
 else:
     print("Belə şəhər yoxdur")
 ```
 
-## **10. `.split()`: sözləri listə çevirmək**
+Qeyd: in `string-lərdə də işləyir:`"a" in "salam"`→`True`.
 
-**String-i hissələrə bölüb list qaytarır.**
+## 10. split(): sözləri listə çevirmək
 
-### **Parametrsiz: boşluqla bölür**
+String-i hissələrə bölüb list qaytarır.
 
-```py
+### Parametrsiz: boşluqla bölür
+
+```python
 cumle = "Mən Python öyrənirəm"
 sozler = cumle.split()
 print(sozler)           # ['Mən', 'Python', 'öyrənirəm']
 print(len(sozler))      # 3 (söz sayı)
+
 print(sozler[0])        # Mən
 print(sozler[-1])       # öyrənirəm
 ```
 
-**Artıq boşluqları da düzgün idarə edir:**
+Ayırıcı ilə
 
-```py
-print("a   b".split())      # ['a', 'b']
-```
-
-### **Ayırıcı ilə**
-
-```py
+```python
 tarix = "12-05-2024"
-print(tarix.split("-"))  
-# ['12', '05', '2024']
+print(tarix.split("-"))    # ['12', '05', '2024']
 
-gun, ay, il = tarix.split("-")  
-# bir sətirdə ayırmaq
+gun, ay, il = tarix.split("-")    # bir sətirdə ayırmaq
 print(f"İl: {il}, Ay: {ay}, Gün: {gun}")
 ```
 
-## **11. `len()`, `min()`, `max()`, `sum()`**
+Dəyişənlərin sayı elementlərin sayına bərabər olmalıdır, yoxsa `ValueError` olur.
 
-```py
+## 11. len(), min(), max(), sum()
+
+```python
 ballar = [85, 92, 70, 66, 100]
 
 print(len(ballar))    # 5     element sayı
@@ -404,45 +397,18 @@ orta = sum(ballar) / len(ballar)
 print(f"Orta bal: {orta:.1f}")    # Orta bal: 82.6
 ```
 
-* **`min()` və `max()` string-lərdə də işləyir (əlifba sırasına görə): `min(["b", "a", "c"])` → `"a"`.**
-* **`sum()` yalnız ədədlərlə işləyir: `sum(["1", "2"])` `TypeError` verir.**
-* **Boş listdə: `sum([])` → `0`, amma `min([])` və `max([])` `ValueError` verir.**
+* `min()` və `max()` string-lərdə də işləyir (əlifba sırasına görə): `min(["b", "a", "c"])` → `"a"`.
+* `sum()` yalnız ədədlərlə işləyir: `sum(["1", "2"])` `TypeError` verir.
 
-## **12. Mini nümunə: tələbə balları**
+## Ümumi
 
-**Bütün dərsi bir yerdə istifadə edək:**
-
-```py
-adlar = ["Elnur", "Aysel", "Vüqar", "Leyla", "Orxan"]
-ballar = [85, 92, 70, 66, 100]
-
-en_yuksek = max(ballar)
-sahibi = adlar[ballar.index(en_yuksek)]
-orta = sum(ballar) / len(ballar)
-
-print(f"Tələbə sayı: {len(adlar)}")
-print(f"Ən yüksək bal: {sahibi} ({en_yuksek})")
-print(f"Orta bal: {orta:.1f}")
-
-# yeni tələbə əlavə edək
-adlar.append("Nigar")
-ballar.append(78)
-
-# sıralanmış ballar (orijinal dəyişmir)
-print(sorted(ballar, reverse=True))   # [100, 92, 85, 78, 70, 66]
-```
-
-**Burada `adlar` və `ballar` paralel listlərdir: eyni indeks eyni tələbəyə aiddir. `ballar.index(en_yuksek)` ilə tapdığımız yeri `adlar`-da istifadə etdik.**
-
-## **Ümumi**
-
-* **List: `[ ]` içində, sıralı, dəyişdirilə bilən elementlər toplusu.**
-* **İndeks: `0`-dan başlayır, `-1` sonuncudur, mövcud olmayan indeks `IndexError`.**
-* **Əlavə: `.append()` sona, `.insert()` istənilən yerə, `.extend()` başqa listin elementlərini.**
-* **Silmə: `.remove()` dəyərə görə, `.pop()` indeksə görə (qaytarır), `del` indeksə/slicing-ə görə, `.clear()` hamısını.**
-* **Slicing: `[start:stop:step]`, yeni list qaytarır. `+` birləşdirir, `*` təkrarlayır.**
-* **Kopya: `b = a` yalnız ikinci addır. Əsl kopya üçün `.copy()`, `a[:]` və ya `list(a)`.**
-* **Sıralama: `.sort()` orijinalı dəyişir (`None` qaytarır), `sorted()` yeni list qaytarır.**
-* **Axtarış: `in` / `not in` var-yox yoxlayır, `.index()` yerini, `.count()` sayını tapır.**
-* **`.split()`: string-i listə çevirir, elementlər string olur.**
-* **`len()`, `min()`, `max()`, `sum()`: say, ən kiçik, ən böyük, cəm.**
+* **List** : `[ ]` içində, sıralı, **dəyişdirilə bilən** elementlər toplusu.
+* **İndeks** : `0`-dan başlayır, `-1` sonuncudur, mövcud olmayan indeks `IndexError`.
+* **Əlavə** : `.append()` sona, `.insert()` istənilən yerə, `.extend()` başqa listin elementlərini.
+* **Silmə** : `.remove()` dəyərə görə, `.pop()` indeksə görə (qaytarır), `del` indeksə/slicing-ə görə, `.clear()` hamısını.
+* **Slicing** : `[start:stop:step]`, yeni list qaytarır. `+` birləşdirir, `*` təkrarlayır.
+* **Kopya** : `b = a` yalnız ikinci addır. Əsl kopya üçün `.copy()`, `a[:]` və ya `list(a)`.
+* **Sıralama** : `.sort()` orijinalı dəyişir (`None` qaytarır), `sorted()` yeni list qaytarır.
+* **Axtarış** : `in` / `not in` var-yox yoxlayır, `.index()` yerini, `.count()` sayını tapır.
+* **`.split()`** : string-i listə çevirir, elementlər string olur.
+* **`len()`, `min()`, `max()`, `sum()`** : say, ən kiçik, ən böyük, cəm.
