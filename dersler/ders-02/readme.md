@@ -1,28 +1,5 @@
-<style>
-  body, .markdown-body {
-    background-color: #0d1117 !important;
-    color: #e6edf3 !important;
-  }
-  a {
-    color: #58a6ff !important;
-  }
-  pre, code {
-    background-color: #161b22 !important;
-    color: #e6edf3 !important;
-  }
-  table, th, td {
-    border-color: #30363d !important;
-    background-color: #0d1117 !important;
-  }
-  blockquote {
-    background-color: #161b22 !important;
-    border-left: 4px solid #58a6ff !important;
-    padding: 8px 12px !important;
-  }
-</style>
-
-<a href="https://github.com/kiboflaglet" target="_blank">
-  <img align="right" src="https://github.com/kiboflaglet.png" width="52" height="52" alt="GitHub Profil" style="border-radius: 50%;" />
+<a href="https://github.com/asankodlasdirmalab" target="_blank">
+  <img align="right" src="https://github.com/asankodlasdirmalab.png" width="52" height="52" alt="GitHub Profil" style="border-radius: 50%;" />
 </a>
 
 # Material - Dəyişənlər, data tipləri, input() və operatorlar
