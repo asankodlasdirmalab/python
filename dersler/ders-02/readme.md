@@ -27,7 +27,7 @@
 
 # Material - Dəyişənlər, data tipləri, input() və operatorlar
 
-> ### 📝 [👉 TAPŞIRIQLARA KEÇİD ET (tapsiriqlar.md) ➔](./tapsiriqlar.md)
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
 
 ---
 
@@ -41,7 +41,7 @@
 * [**6. Riyazi operatorlar**](#6-riyazi-operatorlar)
 * [**7. Təyinat operatorları**](#7-təyinat-operatorları---)
 * [**8. `round()` funksiyası**](#8-round-funksiyası)
-* [**Ümumi Xülasə**](#ümumi)
+* [**Ümumi** ](#ümumi)
 
 ---
 
@@ -510,6 +510,4 @@ print(round(45.99))    # 46   (yuvarlaqlanır)
 - **Operatorlar:** `+ - * / // % **`. `/` həmişə `float`, `//` tam hissə, `%` qalıq, `**` qüvvət.
 - **Təyinat operatorları:** `+= -= *= /= //= %= **=`.
 - **Precedence:** `()` → `**` → `* / // %` → `+ -`. Əmin deyilsinizsə mötərizə qoyun.
-- **`round()`:** `round(x)` tam ədədə, `round(x, n)` `n` onluq işarəyə yuvarlaqlayır. Yarıya düşən ədədlər ən yaxın cüt ədədə gedir (`round(2.5)` → `2`).
-
----
+- **`round()`:** `round(x)` tam ədədə, `round(x, n)` `n` onluq işarəyə yuvarlaqlayır. Yarıya düşən ədədlər ən yaxın cüt ədədə gedir (`round(2.5)` → `2`)
