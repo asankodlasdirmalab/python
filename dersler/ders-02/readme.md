@@ -8,7 +8,7 @@
 
 ---
 
-### 📚 Mündəricat (Səhifə içi keçid)
+### Mövzular
 
 * [**1. Dəyişən nədir?**](#1-dəyişən-nədir)
 * [**2. Dəyişən adlandırma qaydaları**](#2-dəyişən-adlandırma-qaydaları)
