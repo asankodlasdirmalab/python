@@ -1,6 +1,22 @@
+[
+  ![GitHub Profil](https://github.com/asankodlasdirmalab.png)
+](https://github.com/asankodlasdirmalab)
+
 # Material - Dəyişənlər, data tipləri, input() və operatorlar
 
-[Tapşırıqlar](./tapsiriqlar.md)
+> ### [DƏRSİN TAPŞIRIQLARI  ➔](https://markdownpreviewlive.com/tapsiriqlar.md)
+
+### Mövzular
+
+* [**1. Dəyişən nədir?**](https://markdownpreviewlive.com/#1-d%C9%99yi%C5%9F%C9%99n-n%C9%99dir)
+* [**2. Dəyişən adlandırma qaydaları**](https://markdownpreviewlive.com/#2-d%C9%99yi%C5%9F%C9%99n-adland%C4%B1rma-qaydalar%C4%B1)
+* [**3. Data tipləri**](https://markdownpreviewlive.com/#3-data-tipl%C9%99ri)
+* [**4. Type conversion (tipi çevirmək)**](https://markdownpreviewlive.com/#4-type-conversion-tipi-%C3%A7evirm%C9%99k)
+* [**5. `input()`: istifadəçidən məlumat almaq**](https://markdownpreviewlive.com/#5-input-istifad%C9%99%C3%A7id%C9%99n-m%C9%99lumat-almaq)
+* [**6. Riyazi operatorlar**](https://markdownpreviewlive.com/#6-riyazi-operatorlar)
+* [**7. Təyinat operatorları**](https://markdownpreviewlive.com/#7-t%C9%99yinat-operatorlar%C4%B1---)
+* [**8. `round()` funksiyası**](https://markdownpreviewlive.com/#8-round-funksiyas%C4%B1)
+* [**Ümumi** ](https://markdownpreviewlive.com/#%C3%BCmumi)
 
 ## 1. Dəyişən nədir?
 
@@ -8,15 +24,13 @@ Məlumatları yadda saxlamaq və sonra istifadə etmək üçün **dəyişən (va
 
 **Dəyişən** dəyəri yaddaşda saxlayan və ada malik "qutudur".
 
-```python
-ad = "Elnur"
-yas = 20
-boy = 1.75
-
-print(ad)
-print(yas)
-print(boy)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>ad </span><span class="token">=</span><span></span><span class="token">"Elnur"</span><span>
+</span><span>yas </span><span class="token">=</span><span></span><span class="token">20</span><span>
+</span><span>boy </span><span class="token">=</span><span></span><span class="token">1.75</span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span>ad</span><span class="token">)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>yas</span><span class="token">)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>boy</span><span class="token">)</span></code></div></div></pre>
 
 Nəticə:
 
@@ -34,35 +48,29 @@ Yazılışı: `dəyişən_adı = dəyər`. Buradakı **bərabər** işarəsi dem
 
 Dəyişən adından göründüyü kimi, içindəki dəyəri sonradan dəyişdirilə bilər:
 
-```python
-yas = 20
-print(yas)    # 20
-
-yas = 21
-print(yas)    # 21
-
-yas = yas + 1
-print(yas)    # 22
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>yas </span><span class="token">=</span><span></span><span class="token">20</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>yas</span><span class="token">)</span><span></span><span class="token"># 20</span><span>
+</span>
+<span>yas </span><span class="token">=</span><span></span><span class="token">21</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>yas</span><span class="token">)</span><span></span><span class="token"># 21</span><span>
+</span>
+<span>yas </span><span class="token">=</span><span> yas </span><span class="token">+</span><span></span><span class="token">1</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>yas</span><span class="token">)</span><span></span><span class="token"># 22</span></code></div></div></pre>
 
 `yas = yas + 1` "`yas`-ın indiki qiymətinə 1 əlavə et və nəticəni yenidən `yas`-a təyin et".
 
 ### Bir neçə dəyişən bir sətirdə
 
-```python
-a, b, c = 10, 20, 30
-print(a, b, c)      # 10 20 30
-
-x = y = 0           # hamısına eyni dəyər
-print(x, y)         # 0 0
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>a</span><span class="token">,</span><span> b</span><span class="token">,</span><span> c </span><span class="token">=</span><span></span><span class="token">10</span><span class="token">,</span><span></span><span class="token">20</span><span class="token">,</span><span></span><span class="token">30</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a</span><span class="token">,</span><span> b</span><span class="token">,</span><span> c</span><span class="token">)</span><span></span><span class="token"># 10 20 30</span><span>
+</span>
+<span>x </span><span class="token">=</span><span> y </span><span class="token">=</span><span></span><span class="token">0</span><span></span><span class="token"># hamısına eyni dəyər</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>x</span><span class="token">,</span><span> y</span><span class="token">)</span><span></span><span class="token"># 0 0</span></code></div></div></pre>
 
 `print()`-də vergüllə bir neçə dəyəri yan-yana göstərmək olar, aralarına avtomatik boşluq qoyulur:
 
-```python
-yas = 20
-print("Yaşım:", yas)    # Yaşım: 20
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>yas </span><span class="token">=</span><span></span><span class="token">20</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">"Yaşım:"</span><span class="token">,</span><span> yas</span><span class="token">)</span><span></span><span class="token"># Yaşım: 20</span></code></div></div></pre>
 
 ## 2. Dəyişən adlandırma qaydaları
 
@@ -74,11 +82,9 @@ print("Yaşım:", yas)    # Yaşım: 20
 | Yalnız hərf, rəqəm və `_`ola bilər | `ad2`,`seher_adi` | `seher-adi`,`ad$` |
 | Boşluq ola bilməz                        | `seher_adi`         | `seher adi`         |
 
-```python
-2ad = "Elnur"       # SyntaxError
-seher adi = "Bakı"  # SyntaxError
-class = 5           # SyntaxError (Çünki class sözü xüsusi sözdür (keyword))
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>2ad </span><span class="token">=</span><span></span><span class="token">"Elnur"</span><span></span><span class="token"># SyntaxError</span><span>
+</span><span>seher adi </span><span class="token">=</span><span></span><span class="token">"Bakı"</span><span></span><span class="token"># SyntaxError</span><span>
+</span><span></span><span class="token">class</span><span></span><span class="token">=</span><span></span><span class="token">5</span><span></span><span class="token"># SyntaxError (Çünki class sözü xüsusi sözdür (keyword))</span></code></div></div></pre>
 
 ### Keyword-lər (açar sözlər)
 
@@ -97,21 +103,17 @@ Bu sözləri sonrakı dərslərdə öyrənəcəyik.
 
 Python-da dəyişən adları **kiçik hərflə** yazılır, sözlər `_` ilə ayrılır. Buna **snake_case** deyilir.
 
-```python
-telebe_adi = "Aysel"      # ✅ snake_case
-orta_bal = 85.5           # ✅
-telebeAdi = "Aysel"       # ⚠️ camelCase, Python-da qəbul olunmur
-TelebeAdi = "Aysel"       # ⚠️ PascalCase, başqa məqsəd üçündür
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>telebe_adi </span><span class="token">=</span><span></span><span class="token">"Aysel"</span><span></span><span class="token"># ✅ snake_case</span><span>
+</span><span>orta_bal </span><span class="token">=</span><span></span><span class="token">85.5</span><span></span><span class="token"># ✅</span><span>
+</span><span>telebeAdi </span><span class="token">=</span><span></span><span class="token">"Aysel"</span><span></span><span class="token"># ⚠️ camelCase, Python-da qəbul olunmur</span><span>
+</span><span>TelebeAdi </span><span class="token">=</span><span></span><span class="token">"Aysel"</span><span></span><span class="token"># ⚠️ PascalCase, başqa məqsəd üçündür</span></code></div></div></pre>
 
 ### Yaxşı ad seçmək
 
-```python
-x = 20          # ❌ x nədir?
-yas = 20        # ✅ aydındır
-temperatur = 36.6
-mehsul_qiymeti = 12.5
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>x </span><span class="token">=</span><span></span><span class="token">20</span><span></span><span class="token"># ❌ x nədir?</span><span>
+</span><span>yas </span><span class="token">=</span><span></span><span class="token">20</span><span></span><span class="token"># ✅ aydındır</span><span>
+</span><span>temperatur </span><span class="token">=</span><span></span><span class="token">36.6</span><span>
+</span><span>mehsul_qiymeti </span><span class="token">=</span><span></span><span class="token">12.5</span></code></div></div></pre>
 
 Qayda: ad dəyişənin içindəkini izah etməlidir. Çox qısa (`a`, `x`) adlar yalnız qısa riyazi nümunələrdə yaxşıdır.
 
@@ -133,14 +135,12 @@ QEYD: String dəyərlər həmişə DIRNAQDA `""` yazılmalıdır. Ancaq dəyiş�
 
 Dəyərin tipini göstərir:
 
-```python
-print(type(5))          # <class 'int'>
-print(type(3.14))       # <class 'float'>
-print(type("Salam"))    # <class 'str'>
-
-yas = 20
-print(type(yas))        # <class 'int'>
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span class="token">5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'int'></span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span class="token">3.14</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'float'></span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span class="token">"Salam"</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'str'></span><span>
+</span>
+<span>yas </span><span class="token">=</span><span></span><span class="token">20</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>yas</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'int'></span></code></div></div></pre>
 
 ### Qeydlər
 
@@ -150,16 +150,14 @@ print(type(yas))        # <class 'int'>
 
 ### `25` ilə `"25"` fərqi
 
-```python
-a = 25        # int, ədəd
-b = "25"      # str, mətn (2 və 5 simvolu)
-
-print(type(a))    # <class 'int'>
-print(type(b))    # <class 'str'>
-
-print(a + 1)      # 26
-print(b + 1)      # TypeError
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>a </span><span class="token">=</span><span></span><span class="token">25</span><span></span><span class="token"># int, ədəd</span><span>
+</span><span>b </span><span class="token">=</span><span></span><span class="token">"25"</span><span></span><span class="token"># str, mətn (2 və 5 simvolu)</span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>a</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'int'></span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>b</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'str'></span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">+</span><span></span><span class="token">1</span><span class="token">)</span><span></span><span class="token"># 26</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>b </span><span class="token">+</span><span></span><span class="token">1</span><span class="token">)</span><span></span><span class="token"># TypeError</span></code></div></div></pre>
 
 Ekranda eyni görünür, amma birincisi ilə **hesablama** aparmaq olar, ikincisi isə sadəcə mətndir.
 
@@ -173,54 +171,44 @@ Bir tipdən digərinə çevirmək üçün funksiyalar var:
 | `float(x)` | kəsr ədədə çevirir |
 | `str(x)`   | mətnə çevirir        |
 
-```python
-print(int("150"))       # 150
-print(float("3.14"))    # 3.14
-print(str(100))         # "100" (ekranda 100 görünür, amma artıq mətndir)
-
-print(float(5))         # 5.0
-print(int(7.0))         # 7
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">"150"</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 150</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">float</span><span class="token">(</span><span class="token">"3.14"</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 3.14</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">str</span><span class="token">(</span><span class="token">100</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># "100" (ekranda 100 görünür, amma artıq mətndir)</span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span class="token">float</span><span class="token">(</span><span class="token">5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 5.0</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">7.0</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 7</span></code></div></div></pre>
 
 ### `int()` kəsr hissəni silir ancaq tam hissəni saxlayır (yuvarlaqlaşdırmır!)
 
-```python
-print(int(45.99))    # 45
-print(int(7.9))      # 7
-print(int(-7.9))     # -7
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">45.99</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 45</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">7.9</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 7</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">-</span><span class="token">7.9</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># -7</span></code></div></div></pre>
 
 `int(45.99)` `46` yox, `45` verir. `int()` yalnız kəsr hissəni  **atır** .
 
 ### Mətn rəqəm kimi görünmürsə xəta olur
 
-```python
-print(int("abc"))       # ValueError
-print(int("3.14"))      # ValueError (kəsr mətni birbaşa int olmur)
-print(int(float("3.14")))   # 3 (əvvəl float, sonra int)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">"abc"</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># ValueError</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">"3.14"</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># ValueError (kəsr mətni birbaşa int olmur)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">float</span><span class="token">(</span><span class="token">"3.14"</span><span class="token">)</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 3 (əvvəl float, sonra int)</span></code></div></div></pre>
 
 ### Çevirmə dəyişəni dəyişmir
 
-```python
-a = "150"
-int(a)
-print(type(a))    # <class 'str'>   ← hələ də mətn
-
-a = int(a)        # nəticəni yenidən yazmaq lazımdır
-print(type(a))    # <class 'int'>
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>a </span><span class="token">=</span><span></span><span class="token">"150"</span><span>
+</span><span></span><span class="token">int</span><span class="token">(</span><span>a</span><span class="token">)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>a</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'str'>   ← hələ də mətn</span><span>
+</span>
+<span>a </span><span class="token">=</span><span></span><span class="token">int</span><span class="token">(</span><span>a</span><span class="token">)</span><span></span><span class="token"># nəticəni yenidən yazmaq lazımdır</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>a</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'int'></span></code></div></div></pre>
 
 ## 5. `input()`: istifadəçidən məlumat almaq
 
 Biz kodumuz terminalda çalışdırdıqda normalda bütün kodlar işlədikdən sonra proqram dayanır və sönür ancaq `input()`  istifadə etdikdə terminal gözləyir və biz ora nəsə yazıb Enter basamayana qədər kodun davamı ÇALIŞMAYACAQ
 
-```python
-ad = input("Adınız: ") # Terminal bizdən cavab gözləyir
-print("Salam,", ad)   # Enteri basdıqdan sonra növbəti sətir çalışır
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>ad </span><span class="token">=</span><span></span><span class="token">input</span><span class="token">(</span><span class="token">"Adınız: "</span><span class="token">)</span><span></span><span class="token"># Terminal bizdən cavab gözləyir</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">"Salam,"</span><span class="token">,</span><span> ad</span><span class="token">)</span><span></span><span class="token"># Enteri basdıqdan sonra növbəti sətir çalışır</span></code></div></div></pre>
 
- Nümunə:
+Nümunə:
 
 ```
 Adınız: Elnur
@@ -233,32 +221,26 @@ Mötərizədəki mətn istifadəçiyə göstərilən mesajdır və inputun cavab
 
 İstifadəçi `20` yazsa belə, nəticə  **mətndir** :
 
-```python
-yas = input("Yaş: ")
-print(type(yas))     # <class 'str'>
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>yas </span><span class="token">=</span><span></span><span class="token">input</span><span class="token">(</span><span class="token">"Yaş: "</span><span class="token">)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>yas</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'str'></span></code></div></div></pre>
 
 Ədəd lazımdırsa, onu rəqəmə çevirmək lazımdır:
 
-```python
-yas = int(input("Yaş: "))
-print(type(yas))         # <class 'int'>
-print(yas + 5)           # 25 (20 yazılıbsa)
-
-boy = float(input("Boy (m): "))
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>yas </span><span class="token">=</span><span></span><span class="token">int</span><span class="token">(</span><span class="token">input</span><span class="token">(</span><span class="token">"Yaş: "</span><span class="token">)</span><span class="token">)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span>yas</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'int'></span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>yas </span><span class="token">+</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token"># 25 (20 yazılıbsa)</span><span>
+</span>
+<span>boy </span><span class="token">=</span><span></span><span class="token">float</span><span class="token">(</span><span class="token">input</span><span class="token">(</span><span class="token">"Boy (m): "</span><span class="token">)</span><span class="token">)</span></code></div></div></pre>
 
 Burada iki funksiya iç-içədir: əvvəl `input()` işləyir, onun nəticəsi `int()`-ə verilir.
 
 ### Əgər input rəqəmə çevrilməsə onda riyazi hesablama mümkün olmur
 
-```python
-a = input("1-ci ədəd: ")    # 2
-b = input("2-ci ədəd: ")    # 3
-
-print(a + b)              # 23   ← cəm yox, mətnlərin birləşməsi!
-print(int(a) + int(b))      # 5    ← düzgün
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>a </span><span class="token">=</span><span></span><span class="token">input</span><span class="token">(</span><span class="token">"1-ci ədəd: "</span><span class="token">)</span><span></span><span class="token"># 2</span><span>
+</span><span>b </span><span class="token">=</span><span></span><span class="token">input</span><span class="token">(</span><span class="token">"2-ci ədəd: "</span><span class="token">)</span><span></span><span class="token"># 3</span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">+</span><span> b</span><span class="token">)</span><span></span><span class="token"># 23   ← cəm yox, mətnlərin birləşməsi!</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span>a</span><span class="token">)</span><span></span><span class="token">+</span><span></span><span class="token">int</span><span class="token">(</span><span>b</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 5    ← düzgün</span></code></div></div></pre>
 
 Ədəd kimi toplamaq üçün əvvəlcə `int()` və ya `float()` ilə çevirmək lazımdır.
 
@@ -274,101 +256,81 @@ print(int(a) + int(b))      # 5    ← düzgün
 | `%`    | qalıq      | `10 % 3`  | `1`                  |
 | `**`   | qüvvət    | `10 ** 3` | `1000`               |
 
-```python
-a = 17
-b = 5
-
-print(a + b)     # 22
-print(a - b)     # 12
-print(a * b)     # 85
-print(a / b)     # 3.4
-print(a // b)    # 3
-print(a % b)     # 2
-print(a ** b)    # 1419857
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>a </span><span class="token">=</span><span></span><span class="token">17</span><span>
+</span><span>b </span><span class="token">=</span><span></span><span class="token">5</span><span>
+</span>
+<span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">+</span><span> b</span><span class="token">)</span><span></span><span class="token"># 22</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">-</span><span> b</span><span class="token">)</span><span></span><span class="token"># 12</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">*</span><span> b</span><span class="token">)</span><span></span><span class="token"># 85</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">/</span><span> b</span><span class="token">)</span><span></span><span class="token"># 3.4</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">//</span><span> b</span><span class="token">)</span><span></span><span class="token"># 3</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">%</span><span> b</span><span class="token">)</span><span></span><span class="token"># 2</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>a </span><span class="token">**</span><span> b</span><span class="token">)</span><span></span><span class="token"># 1419857</span></code></div></div></pre>
 
 ### `/` həmişə `float` qaytarır
 
-```python
-print(10 / 2)     # 5.0   (5 yox!)
-print(7 / 2)      # 3.5
-print(type(10 / 2))   # <class 'float'>
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">/</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 5.0   (5 yox!)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">7</span><span></span><span class="token">/</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 3.5</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">type</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">/</span><span></span><span class="token">2</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># <class 'float'></span></code></div></div></pre>
 
 ### `/` ilə `//` fərqi
 
 * `/` adi bölmədir, kəsr hissə ilə birlikdə nəticə verir.
 * `//`  **tam bölmədir** , yalnız tam hissəni qaytarır
 
-```python
-print(17 / 5)     # 3.4
-print(17 // 5)    # 3
-print(17 % 5)     # 2
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">17</span><span></span><span class="token">/</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token"># 3.4</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">17</span><span></span><span class="token">//</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token"># 3</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">17</span><span></span><span class="token">%</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token"># 2</span></code></div></div></pre>
 
 `%` faiz işarəsi iki ədədin qalığını tapmaq üçündür. Məsələn 17-ni 5-ə böləndə 3 olur ancaq 2 qalıq qalır və bizə həmin 2-ni qaytarır
 
-```python
-print((17 // 5) * 5 + 17 % 5)    # 17
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">(</span><span class="token">17</span><span></span><span class="token">//</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token">*</span><span></span><span class="token">5</span><span></span><span class="token">+</span><span></span><span class="token">17</span><span></span><span class="token">%</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token"># 17</span></code></div></div></pre>
 
 `%` (qalıq) nə üçün lazımdır?
 
-```python
-print(10 % 2)     # 0   → cüt ədəd
-print(7 % 2)      # 1   → tək ədəd
-print(47 % 10)    # 7   → ədədin son rəqəmi
-print(47 // 10)   # 4   → ədədin onluq rəqəmi
-print(3 % 10)     # 3   (kiçik ədəd böyüyə bölünəndə qalıq özüdür)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">%</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 0   → cüt ədəd</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">7</span><span></span><span class="token">%</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 1   → tək ədəd</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">47</span><span></span><span class="token">%</span><span></span><span class="token">10</span><span class="token">)</span><span></span><span class="token"># 7   → ədədin son rəqəmi</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">47</span><span></span><span class="token">//</span><span></span><span class="token">10</span><span class="token">)</span><span></span><span class="token"># 4   → ədədin onluq rəqəmi</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">3</span><span></span><span class="token">%</span><span></span><span class="token">10</span><span class="token">)</span><span></span><span class="token"># 3   (kiçik ədəd böyüyə bölünəndə qalıq özüdür)</span></code></div></div></pre>
 
 Saniyəni saat/dəqiqə/saniyəyə çevirmək:
 
-```python
-saniye = 3725
-saat = saniye // 3600
-qalan = saniye % 3600
-deqiqe = qalan // 60
-san = qalan % 60
-print(saat, "saat", deqiqe, "dəqiqə", san, "saniyə")
-# 1 saat 2 dəqiqə 5 saniyə
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>saniye </span><span class="token">=</span><span></span><span class="token">3725</span><span>
+</span><span>saat </span><span class="token">=</span><span> saniye </span><span class="token">//</span><span></span><span class="token">3600</span><span>
+</span><span>qalan </span><span class="token">=</span><span> saniye </span><span class="token">%</span><span></span><span class="token">3600</span><span>
+</span><span>deqiqe </span><span class="token">=</span><span> qalan </span><span class="token">//</span><span></span><span class="token">60</span><span>
+</span><span>san </span><span class="token">=</span><span> qalan </span><span class="token">%</span><span></span><span class="token">60</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>saat</span><span class="token">,</span><span></span><span class="token">"saat"</span><span class="token">,</span><span> deqiqe</span><span class="token">,</span><span></span><span class="token">"dəqiqə"</span><span class="token">,</span><span> san</span><span class="token">,</span><span></span><span class="token">"saniyə"</span><span class="token">)</span><span>
+</span><span></span><span class="token"># 1 saat 2 dəqiqə 5 saniyə</span></code></div></div></pre>
 
 ### `**` qüvvət
 
-```python
-print(2 ** 8)      # 256
-print(5 ** 2)      # 25
-print(9 ** 0.5)    # 3.0   (0.5 qüvvət = kvadrat kök)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">2</span><span></span><span class="token">**</span><span></span><span class="token">8</span><span class="token">)</span><span></span><span class="token"># 256</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">5</span><span></span><span class="token">**</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 25</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">9</span><span></span><span class="token">**</span><span></span><span class="token">0.5</span><span class="token">)</span><span></span><span class="token"># 3.0   (0.5 qüvvət = kvadrat kök)</span></code></div></div></pre>
 
 ### Sıfıra bölmə
 
-```python
-print(10 / 0)     # ZeroDivisionError
-print(10 // 0)    # ZeroDivisionError
-print(10 % 0)     # ZeroDivisionError
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">/</span><span></span><span class="token">0</span><span class="token">)</span><span></span><span class="token"># ZeroDivisionError</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">//</span><span></span><span class="token">0</span><span class="token">)</span><span></span><span class="token"># ZeroDivisionError</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">%</span><span></span><span class="token">0</span><span class="token">)</span><span></span><span class="token"># ZeroDivisionError</span></code></div></div></pre>
 
 ### `int` və `float` qarışanda
 
 Əməliyyatda ən azı biri `float`-dursa, nəticə `float` olur:
 
-```python
-print(5 + 3)       # 8
-print(5 + 3.0)     # 8.0
-print(2 * 2.5)     # 5.0
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">5</span><span></span><span class="token">+</span><span></span><span class="token">3</span><span class="token">)</span><span></span><span class="token"># 8</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">5</span><span></span><span class="token">+</span><span></span><span class="token">3.0</span><span class="token">)</span><span></span><span class="token"># 8.0</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">2</span><span></span><span class="token">*</span><span></span><span class="token">2.5</span><span class="token">)</span><span></span><span class="token"># 5.0</span></code></div></div></pre>
 
 ## 7. Təyinat operatorları (`+=`, `-=`, `*=`, `/=`, `//=`, `%=`, `**=`)
 
 Dəyişənin qiymətini özünə əsaslanaraq dəyişmək üçün qısa yazılışdır.
 
-```python
-x = 10
-x = x + 5      # uzun yazılış
-x += 5         # qısa yazılış, eynidir
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>x </span><span class="token">=</span><span></span><span class="token">10</span><span>
+</span><span>x </span><span class="token">=</span><span> x </span><span class="token">+</span><span></span><span class="token">5</span><span></span><span class="token"># uzun yazılış</span><span>
+</span><span>x </span><span class="token">+=</span><span></span><span class="token">5</span><span></span><span class="token"># qısa yazılış, eynidir</span></code></div></div></pre>
 
 | Qısa       | Uzun           | `x = 10`olsa, nəticə |
 | ----------- | -------------- | ------------------------ |
@@ -382,25 +344,19 @@ x += 5         # qısa yazılış, eynidir
 
 Nümunə:
 
-```python
-balans = 500
-balans += 200     # pul əlavə olundu
-print(balans)     # 700
-balans -= 150     # pul çıxarıldı
-print(balans)     # 550
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span>balans </span><span class="token">=</span><span></span><span class="token">500</span><span>
+</span><span>balans </span><span class="token">+=</span><span></span><span class="token">200</span><span></span><span class="token"># pul əlavə olundu</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>balans</span><span class="token">)</span><span></span><span class="token"># 700</span><span>
+</span><span>balans </span><span class="token">-=</span><span></span><span class="token">150</span><span></span><span class="token"># pul çıxarıldı</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span>balans</span><span class="token">)</span><span></span><span class="token"># 550</span></code></div></div></pre>
 
-```python
-print(2 + 3 * 4)       # 14   (əvvəl 3 * 4, sonra + 2)
-print((2 + 3) * 4)     # 20   (mötərizə əvvəl işləyir)
-print(2 + 3 * 4 ** 2)  # 50   (4 ** 2 = 16, 3 * 16 = 48, 2 + 48 = 50)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">2</span><span></span><span class="token">+</span><span></span><span class="token">3</span><span></span><span class="token">*</span><span></span><span class="token">4</span><span class="token">)</span><span></span><span class="token"># 14   (əvvəl 3 * 4, sonra + 2)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">(</span><span class="token">2</span><span></span><span class="token">+</span><span></span><span class="token">3</span><span class="token">)</span><span></span><span class="token">*</span><span></span><span class="token">4</span><span class="token">)</span><span></span><span class="token"># 20   (mötərizə əvvəl işləyir)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">2</span><span></span><span class="token">+</span><span></span><span class="token">3</span><span></span><span class="token">*</span><span></span><span class="token">4</span><span></span><span class="token">**</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 50   (4 ** 2 = 16, 3 * 16 = 48, 2 + 48 = 50)</span></code></div></div></pre>
 
 ### Addım-addım nümunə
 
-```python
-print((10 + 5) * 2 - 8 / 4)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">+</span><span></span><span class="token">5</span><span class="token">)</span><span></span><span class="token">*</span><span></span><span class="token">2</span><span></span><span class="token">-</span><span></span><span class="token">8</span><span></span><span class="token">/</span><span></span><span class="token">4</span><span class="token">)</span></code></div></div></pre>
 
 1. Mötərizə: `(10 + 5)` → `15`
 2. Vurma və bölmə (soldan sağa): `15 * 2` → `30`, `8 / 4` → `2.0`
@@ -410,39 +366,31 @@ Nəticə: `28.0`
 
 ### Eyni səviyyədə soldan sağa
 
-```python
-print(10 - 3 - 2)     # 5   ((10 - 3) - 2)
-print(20 / 5 * 2)     # 8.0 ((20 / 5) * 2, 20 / 10 yox!)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">10</span><span></span><span class="token">-</span><span></span><span class="token">3</span><span></span><span class="token">-</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 5   ((10 - 3) - 2)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">20</span><span></span><span class="token">/</span><span></span><span class="token">5</span><span></span><span class="token">*</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 8.0 ((20 / 5) * 2, 20 / 10 yox!)</span></code></div></div></pre>
 
 ### `**` ilə mənfi ədəd
 
-```python
-print(-2 ** 2)       # -4   (əvvəl 2 ** 2 = 4, sonra mənfi)
-print((-2) ** 2)     # 4
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">-</span><span class="token">2</span><span></span><span class="token">**</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># -4   (əvvəl 2 ** 2 = 4, sonra mənfi)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">(</span><span class="token">-</span><span class="token">2</span><span class="token">)</span><span></span><span class="token">**</span><span></span><span class="token">2</span><span class="token">)</span><span></span><span class="token"># 4</span></code></div></div></pre>
 
 ## 8. `round()` funksiyası
 
 Ədədi yuvarlaqlaşdırır.
 
-```python
-print(round(3.7))          # 4
-print(round(3.2))          # 3
-print(round(3.14159, 2))   # 3.14   (2 onluq işarəyə qədər)
-print(round(3.14159, 3))   # 3.142
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">3.7</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 4</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">3.2</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 3</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">3.14159</span><span class="token">,</span><span></span><span class="token">2</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 3.14   (2 onluq işarəyə qədər)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">3.14159</span><span class="token">,</span><span></span><span class="token">3</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 3.142</span></code></div></div></pre>
 
 İkinci parametr neçə onluq işarə saxlanılacağını bildirir.
 
 ### `round(2.5)` və `round(3.5)`
 
-```python
-print(round(2.5))    # 2
-print(round(3.5))    # 4
-print(round(4.5))    # 4
-print(round(5.5))    # 6
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">2.5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 2</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">3.5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 4</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">4.5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 4</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">5.5</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 6</span></code></div></div></pre>
 
 Qaydadan gözlədiyimiz kimi `2.5 → 3` olmur. Python tam yarıya düşən ədədləri **ən yaxın cüt ədədə** yuvarlaqlayır (banker's rounding):
 
@@ -452,10 +400,8 @@ Qaydadan gözlədiyimiz kimi `2.5 → 3` olmur. Python tam yarıya düşən əd�
 
 ### `round()` ilə `int()` fərqi
 
-```python
-print(int(45.99))      # 45   (kəsr atılır)
-print(round(45.99))    # 46   (yuvarlaqlanır)
-```
+<pre><div class="relative group my-4"><div class="flex items-center justify-between bg-gray-200 dark:bg-gray-700 px-4 py-1.5 rounded-t text-xs text-gray-600 dark:text-gray-300 font-mono"><span>python</span><button class="flex items-center gap-1 hover:text-gray-900 dark:hover:text-white transition-colors" title="Copy code"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy" aria-hidden="true"></svg>Copy</button></div><div><code class="language-python"><span class="token">print</span><span class="token">(</span><span class="token">int</span><span class="token">(</span><span class="token">45.99</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 45   (kəsr atılır)</span><span>
+</span><span></span><span class="token">print</span><span class="token">(</span><span class="token">round</span><span class="token">(</span><span class="token">45.99</span><span class="token">)</span><span class="token">)</span><span></span><span class="token"># 46   (yuvarlaqlanır)</span></code></div></div></pre>
 
 ## Ümumi
 
