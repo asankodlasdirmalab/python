@@ -1,4 +1,6 @@
-## Tapşırıqlar - Python Dərs 6: Dövrlər (for və while)
+# Tapşırıqlar -Dövrlər
+
+> ### 📖[ MATERIAL](./readme.md)
 
 ### Tapşırıqlar
 
