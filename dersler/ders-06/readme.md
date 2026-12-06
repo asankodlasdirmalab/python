@@ -1,5 +1,7 @@
 # Material - Dövrlər
 
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
+
 ## Mövzular
 
 * [1. Dövr nədir?](#1-d%C3%B6vr-n%C9%99dir)

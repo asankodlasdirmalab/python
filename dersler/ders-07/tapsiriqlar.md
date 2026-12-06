@@ -1,5 +1,6 @@
+# Tapşırıqlar - Tuple, Set və Dictionary
 
-### Python Dərs 7: Tuple, Set və Dictionary
+> ### 📖[ MATERIAL](./readme.md)
 
 #### Tapşırıqlar
 
