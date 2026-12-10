@@ -25,8 +25,5 @@
    * `profil(ad="Elnur", yas=20, seher="Bakı")` çağırın
 10. Funksiyanın içində `x = 10` yaradın və göstərin.
     * funksiyadan kənarda `print(x)` yazıb xətaya baxın
-11. `topla(a: int, b: int) -> int` funksiyası yazın (type hints ilə).
-    * `topla(2, 3)` çağırın
-    * `topla("Sa", "lam")` çağırın, nə baş verdiyini şərh ilə yazın
-12. `geri_say(n)` rekursiv funksiyası yazın.
+11. `geri_say(n)` rekursiv funksiyası yazın.
     * `geri_say(5)` ekranda `5, 4, 3, 2, 1, Bitdi!` göstərsin

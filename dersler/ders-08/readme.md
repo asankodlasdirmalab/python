@@ -1,6 +1,22 @@
-# **Material - Funksiyalar**
+# Material - Funksiyalar
 
-## **1. Funksiya nədir?**
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
+
+## Mövzular
+
+* [1. Funksiya nədir?](#funksiya-nədir)
+* [2. `def`: funksiya yaratmaq və çağırmaq](#2-def-funksiya-yaratmaq-və-çağırmaq)
+* [3. Parameter və Argument](#3-parameter-və-argument)
+* [4. `return` və void](#4-return-və-void)
+* [5. Default parametrlər - İlkin təyin olunan](#5-default-parametrlər---ilkin-təyin-olunan)
+* [6. Keyword (adlı) argumentlər](#6-keyword-adlı-argumentlər)
+* [7. `*args`: istənilən sayda argument](#7-args-istənilən-sayda-argument)
+* [8. `**kwargs`: istənilən sayda keyword argument](#8-kwargs-istənilən-sayda-keyword-argument)
+* [9. Scope: local və global](#9-scope-local-və-global)
+* [10. Recursion (rekursiya)](#11-recursion-rekursiya)
+* [Ümumi](#ümumi)
+
+## Funksiya nədir?
 
 **Tutaq ki, proqramda üç yerdə iki ədədin cəmini hesablayıb nəticəni göstərmək lazımdır:**
 
@@ -312,10 +328,10 @@ print(x)          # NameError: name 'x' is not defined
 **Funksiyanın xaricində yaradılan dəyişən hər yerdən əlçatan ola bilir:**
 
 ```py
-mektеb = "Məktəb 5"    
+mektеb = "Məktəb 5"  
 
 def goster():
-    print(mektеb)      
+    print(mektеb)  
 
 goster()
 ```
@@ -345,48 +361,7 @@ artir()
 print(say)    # 2
 ```
 
-## **10. Type hints - Funksiyanın və parametrlərin tipini təyin etmək**
-
-**Parametrin və nəticənin hansı tipdə olmalı olduğunu göstərmək üçün**
-
-**`:` və `->` işlədilir:**
-
-```py
-def topla(a: int, b: int) -> int:
-    return a + b
-
-def salamla(ad: str, mesaj: str = "Salam") -> str:
-    return f"{mesaj}, {ad}!"
-
-def orta(ballar: list[int]) -> float:
-    return sum(ballar) / len(ballar)
-
-def goster(ad: str) -> None:       # void funksiya: None
-    print(ad)
-```
-
-* **`a: int` parametrin tipidir.**
-* **`-> int` funksiyanın qaytardığı tipdir.**
-* **`-> None` heç nə qaytarmayan funksiya deməkdir.**
-* **Default ilə birlikdə: `mesaj: str = "Salam"`.**
-* **Dəyişən üçün də olur: `yas: int = 20`.**
-
-**Type hint yalnız görünün üçündür,  səhv tip yazanda error vermir:**
-
-```py
-def topla(a: int, b: int) -> int:
-    return a + b
-
-print(topla("Sa", "lam"))    # Salam   ← xəta vermir!
-```
-
-**Type hints nə üçün lazımdır?**
-
-* **Funksiyanın nə iş gördüyünü dəqiq təyin etmək üçün.**
-* **VS Code səhv tipləri xəbərdarlıqla göstərə bilir**
-* **`mypy` kimi alətlər kodu işə salmadan tipləri yoxlayır.**
-
-## **11. Recursion (rekursiya)**
+## **10. Recursion (rekursiya)**
 
 **Rekursiya funksiyanın özünü çağırmasıdır.**
 
